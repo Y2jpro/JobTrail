@@ -114,16 +114,6 @@ API Documentation
 
 JobTrail provides REST API endpoints for user authentication, dashboard information, company data, and job application management.
 
-Base URL
-
-Production:
-
-https://jobtrail-api-r4ug.onrender.com
-
-Local:
-
-http://localhost:3000
-
 Authentication
 
 Method| Endpoint| Description
