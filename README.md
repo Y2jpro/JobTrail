@@ -2,7 +2,6 @@ JobTrail — Job Application Tracker
 
 A full-stack web application that helps users organize, track, and manage their job applications in one place.
 
-Live Demo: https://jobtrail-api-r4ug.onrender.com/
 
 GitHub Repository: https://github.com/Y2jpro/Api
 
